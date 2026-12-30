@@ -1,0 +1,23 @@
+:root{--bg:#fff;--ink:#0a0a0a;--mut:#666;--red:#e30613;--sport:#e30613;--study:#0047bb;--rest:var(--ink);--work:#aaa;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0d0d0d;--ink:#f4f4f4;--mut:#aaa;--study:#5b93ff;--work:#666}}
+*{box-sizing:border-box;border-radius:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 "Helvetica Neue",Helvetica,Arial,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:640px;margin:auto;padding:24px 20px 48px}
+h1{font-size:clamp(3.5rem,17vw,6.5rem);line-height:.9;letter-spacing:-.05em;margin:0 0 24px;border-top:12px solid var(--red);padding-top:12px}
+h2{font-size:1.5rem;letter-spacing:-.02em;border-top:2px solid;padding-top:8px}
+nav{display:grid;grid-template-columns:repeat(3,1fr);border-block:2px solid;margin-bottom:20px}
+button,input{font:inherit;font-weight:700;color:var(--ink);background:var(--bg);border:2px solid var(--ink);padding:10px 14px}
+nav button{border:0;text-align:left}button[aria-pressed=true]{background:var(--red);color:#fff}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+#strip{display:flex;height:28px;margin:8px 0}progress{width:100%;height:8px;appearance:none;border:0}
+progress::-webkit-progress-bar{background:#8884}progress::-webkit-progress-value{background:var(--red)}progress::-moz-progress-bar{background:var(--red)}
+label.t{display:grid;grid-template-columns:64px 1fr 28px;gap:12px;padding:14px 0 14px 10px;border-top:1px solid;border-left:6px solid}
+label.t input{grid-column:3;grid-row:1;width:26px;height:26px;margin:0;accent-color:var(--red)}
+label.t>small{grid-column:1;grid-row:1;font-weight:700;color:var(--ink);font-size:1.1rem}label.t span{grid-column:2;grid-row:1}
+label.t b{display:block}small{color:var(--mut)}input:checked~span b{text-decoration:line-through}
+.m{border-top:2px solid;padding:12px 0}.m b{font-size:1.4rem}.m.now{color:var(--red)}
+.al{display:flex;justify-content:space-between;align-items:center;border-top:1px solid;padding:10px 0;font-size:2rem;font-weight:700}
+.al button{font-size:1rem;margin-left:8px}
+#ring{position:fixed;inset:0;background:var(--red);color:#fff;padding:48px 24px;overflow:auto;z-index:9}
+#ring h2{font-size:5rem;margin:0;border:0}#q{font-size:1.6rem;font-weight:700}
+#ring input,#ring button{background:#fff;color:#000;border-color:#000;font-size:1.3rem}

@@ -1,0 +1,15 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Rutinitas 2027</title><meta name="theme-color" content="#e30613">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><link rel="stylesheet" href="style.css"></head><body>
+<main><h1>Rutinitas<br>2027</h1>
+<nav><button id="tDay" aria-pressed="true">Harian</button><button id="tPlan" aria-pressed="false">Rencana</button><button id="tAlarm" aria-pressed="false">Alarm</button></nav>
+<section id="day"><div class="row"><button id="prev" aria-label="Sebelumnya">‹</button><input type="date" id="date" min="2027-01-01" max="2027-12-31"><button id="next" aria-label="Berikutnya">›</button></div>
+<h2 id="focus"></h2><div id="strip"></div><small>Merah olahraga, biru belajar, hitam istirahat, abu-abu lainnya</small>
+<p id="score"></p><progress id="bar" max="100" value="0"></progress><div id="list"></div><small id="save">Centang tersimpan di perangkat ini.</small></section>
+<section id="plan" hidden></section>
+<section id="alarm" hidden><p><b>Alarm hanya berbunyi jika aplikasi terbuka dan layar menyala.</b> Sebelum tidur, tekan “Mode jaga”, sambungkan charger, dan biarkan layar ini terbuka.</p>
+<div class="row"><input type="time" id="at" value="05:00"><button id="add">Tambah alarm</button></div><div id="alarms"></div>
+<div class="row"><button id="guard">Mode jaga</button><button id="test">Coba alarm</button></div><p id="status">Mode jaga belum aktif.</p></section></main>
+<div id="ring" hidden role="alertdialog"><h2>Bangun</h2><p id="step"></p><p id="q"></p><div id="ans" class="row"></div><p id="msg"></p></div>
+<script src="app.js"></script><script src="alarm.js"></script></body></html>
